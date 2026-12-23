@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hamidiqbalseo.github.io/sitemap.xml
